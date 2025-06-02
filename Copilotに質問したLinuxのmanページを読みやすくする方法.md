@@ -98,7 +98,7 @@ sudo apt install man2html
 man xxx | man2html > xxx.html
 ```
 
-### ** `apropos` で関連コマンドを探す**
+### **`apropos` で関連コマンドを探す**
 
 もし `man` ページを読む前に関連するコマンドをざっくり調べたいなら、`apropos` が便利です。
 
